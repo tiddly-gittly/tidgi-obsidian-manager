@@ -25,10 +25,10 @@ importers:
         version: 18.3.1(react@18.3.1)
       tiddlywiki:
         specifier: ^5.3.8
-        version: 5.3.8
+        version: 5.4.1
       tiddlywiki-plugin-dev:
         specifier: ^0.5.7
-        version: 0.5.7(@babel/core@7.29.0(supports-color@7.2.0))(@types/node@25.6.0)(postcss-load-config@6.0.1(jiti@2.6.1)(postcss@8.5.28)(yaml@2.8.3))(postcss@8.5.28)(supports-color@7.2.0)(svelte@5.55.3(@typescript-eslint/types@8.58.2))(tiddlywiki@5.3.8)(typescript@6.0.2)
+        version: 0.5.7(@babel/core@7.29.0(supports-color@7.2.0))(@types/node@25.6.0)(postcss@8.5.28)(supports-color@7.2.0)(svelte@5.55.3(@typescript-eslint/types@8.58.2))(tiddlywiki@5.4.1)(typescript@6.0.2)
     devDependencies:
       '@modern-js/eslint-config':
         specifier: ^2.46.1
@@ -3494,10 +3494,6 @@ packages:
     resolution: {integrity: sha512-NXYBzinNrblfraPGyrbPoD19C1h9lfI/1mzgWYvXUTe414Gz/X1FD2XBZSZM7rRTrMA8JL3OtAaGifrIKhQ5yQ==}
     engines: {node: '>= 12.0.0'}
 
-  lilconfig@3.1.3:
-    resolution: {integrity: sha512-/vlFKAoH5Cgt3Ie+JLhRbwOsCQePABiU3tJ1egGvyQ+33R/vcwM2Zl2QR/LzjsBeItPt3oSVXapn+m4nQDvpzw==}
-    engines: {node: '>=14'}
-
   lint-staged@16.4.0:
     resolution: {integrity: sha512-lBWt8hujh/Cjysw5GYVmZpFHXDCgZzhrOm8vbcUdobADZNOK/bRshr2kM3DfgrrtR1DQhfupW9gnIXOfiFi+bw==}
     engines: {node: '>=20.17'}
@@ -3918,24 +3914,6 @@ packages:
     engines: {node: '>=18.0.0'}
     peerDependencies:
       postcss: ^8.0.0
-
-  postcss-load-config@6.0.1:
-    resolution: {integrity: sha512-oPtTM4oerL+UXmx+93ytZVN82RrlY/wPUV8IeDxFrzIjXOLF1pN+EmKPLbubvKHT2HC20xXsCAH2Z+CKV6Oz/g==}
-    engines: {node: '>= 18'}
-    peerDependencies:
-      jiti: '>=1.21.0'
-      postcss: '>=8.0.9'
-      tsx: ^4.8.1
-      yaml: ^2.4.2
-    peerDependenciesMeta:
-      jiti:
-        optional: true
-      postcss:
-        optional: true
-      tsx:
-        optional: true
-      yaml:
-        optional: true
 
   postcss-modules-extract-imports@3.1.0:
     resolution: {integrity: sha512-k3kNe0aNFQDAZGbin48pL2VNidTF0w4/eASDsxlyspobzU3wZQLOGj7L9gfRe0Jo9/4uud09DsjFNH7winGv8Q==}
@@ -4455,9 +4433,9 @@ packages:
     peerDependencies:
       tiddlywiki: '>=5.2.0'
 
-  tiddlywiki@5.3.8:
-    resolution: {integrity: sha512-T25acZfdhAX/lUVPY/9SXo7bMJKgSaMs5PDOb83S2WKbTCD7DnOUQ4aC3qDy0j5XqlCn4ih3mzMWct3xnQx+Mw==}
-    engines: {node: '>=0.8.2'}
+  tiddlywiki@5.4.1:
+    resolution: {integrity: sha512-5Pnk7j8cUMoQHD0CarOWd4ixITURsN4DJxLfg8AGYSMiQoOHH6bp8JDCAgSdvZHRCQmvXtbm5FRxBFBT6WG24A==}
+    engines: {node: '>=20.0.0'}
     hasBin: true
 
   tinyexec@1.1.1:
@@ -8558,9 +8536,6 @@ snapshots:
       lightningcss-win32-arm64-msvc: 1.32.0
       lightningcss-win32-x64-msvc: 1.32.0
 
-  lilconfig@3.1.3:
-    optional: true
-
   lint-staged@16.4.0:
     dependencies:
       commander: 14.0.3
@@ -9140,15 +9115,6 @@ snapshots:
       read-cache: 1.0.0
       resolve: 1.22.11
 
-  postcss-load-config@6.0.1(jiti@2.6.1)(postcss@8.5.28)(yaml@2.8.3):
-    dependencies:
-      lilconfig: 3.1.3
-    optionalDependencies:
-      jiti: 2.6.1
-      postcss: 8.5.28
-      yaml: 2.8.3
-    optional: true
-
   postcss-modules-extract-imports@3.1.0(postcss@8.5.28):
     dependencies:
       postcss: 8.5.28
@@ -9668,14 +9634,13 @@ snapshots:
 
   supports-preserve-symlinks-flag@1.0.0: {}
 
-  svelte-preprocess@6.0.3(@babel/core@7.29.0(supports-color@7.2.0))(less@4.6.4)(postcss-load-config@6.0.1(jiti@2.6.1)(postcss@8.5.28)(yaml@2.8.3))(postcss@8.5.28)(sass@1.99.0)(stylus@0.64.0(supports-color@7.2.0))(svelte@5.55.3(@typescript-eslint/types@8.58.2))(typescript@6.0.2):
+  svelte-preprocess@6.0.3(@babel/core@7.29.0(supports-color@7.2.0))(less@4.6.4)(postcss@8.5.28)(sass@1.99.0)(stylus@0.64.0(supports-color@7.2.0))(svelte@5.55.3(@typescript-eslint/types@8.58.2))(typescript@6.0.2):
     dependencies:
       svelte: 5.55.3(@typescript-eslint/types@8.58.2)
     optionalDependencies:
       '@babel/core': 7.29.0(supports-color@7.2.0)
       less: 4.6.4
       postcss: 8.5.28
-      postcss-load-config: 6.0.1(jiti@2.6.1)(postcss@8.5.28)(yaml@2.8.3)
       sass: 1.99.0
       stylus: 0.64.0(supports-color@7.2.0)
       typescript: 6.0.2
@@ -9719,7 +9684,7 @@ snapshots:
 
   text-table@0.2.0: {}
 
-  tiddlywiki-plugin-dev@0.5.7(@babel/core@7.29.0(supports-color@7.2.0))(@types/node@25.6.0)(postcss-load-config@6.0.1(jiti@2.6.1)(postcss@8.5.28)(yaml@2.8.3))(postcss@8.5.28)(supports-color@7.2.0)(svelte@5.55.3(@typescript-eslint/types@8.58.2))(tiddlywiki@5.3.8)(typescript@6.0.2):
+  tiddlywiki-plugin-dev@0.5.7(@babel/core@7.29.0(supports-color@7.2.0))(@types/node@25.6.0)(postcss@8.5.28)(supports-color@7.2.0)(svelte@5.55.3(@typescript-eslint/types@8.58.2))(tiddlywiki@5.4.1)(typescript@6.0.2):
     dependencies:
       '@tailwindcss/postcss': 4.2.2
       autoprefixer: 10.4.27(postcss@8.5.28)
@@ -9745,11 +9710,11 @@ snapshots:
       simple-git: 3.36.0(supports-color@7.2.0)
       stylus: 0.64.0(supports-color@7.2.0)
       tailwindcss: 4.2.2
-      tiddlywiki: 5.3.8
+      tiddlywiki: 5.4.1
       uglify-js: 3.19.3
       ws: 8.20.0
     optionalDependencies:
-      svelte-preprocess: 6.0.3(@babel/core@7.29.0(supports-color@7.2.0))(less@4.6.4)(postcss-load-config@6.0.1(jiti@2.6.1)(postcss@8.5.28)(yaml@2.8.3))(postcss@8.5.28)(sass@1.99.0)(stylus@0.64.0(supports-color@7.2.0))(svelte@5.55.3(@typescript-eslint/types@8.58.2))(typescript@6.0.2)
+      svelte-preprocess: 6.0.3(@babel/core@7.29.0(supports-color@7.2.0))(less@4.6.4)(postcss@8.5.28)(sass@1.99.0)(stylus@0.64.0(supports-color@7.2.0))(svelte@5.55.3(@typescript-eslint/types@8.58.2))(typescript@6.0.2)
     transitivePeerDependencies:
       - '@babel/core'
       - '@types/node'
@@ -9764,7 +9729,7 @@ snapshots:
       - typescript
       - utf-8-validate
 
-  tiddlywiki@5.3.8: {}
+  tiddlywiki@5.4.1: {}
 
   tinyexec@1.1.1: {}
 
