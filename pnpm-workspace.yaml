@@ -8,3 +8,6 @@ allowBuilds:
   svelte-preprocess: true
   unrs-resolver: true
   core-js: false
+
+publicHoistPattern:
+  - '*eslint*'
