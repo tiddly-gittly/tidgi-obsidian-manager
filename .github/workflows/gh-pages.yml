@@ -70,6 +70,7 @@ jobs:
           path: ./dist
 
   deploy:
+    environment: github-pages
     needs: build
     if: needs.build.outputs.enabled == 'true'
     permissions:
